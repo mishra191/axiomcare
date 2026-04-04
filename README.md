@@ -61,7 +61,7 @@ AxiomCare is an intelligent Q&A system that turns healthcare knowledge sources i
 
 1. Clone and navigate to project:
 ```bash
-cd /Users/shaurya/workspace/axiomcare
+
 ```
 
 2. Set up environment:
